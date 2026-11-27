@@ -1,0 +1,14 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kırık Frekans — Karadere Birliği</title><link rel="stylesheet" href="arayuz.css"></head>
+<body><canvas id="world"></canvas>
+<div id="hud" hidden><div id="match"><div class="score blue"><b id="score0">0</b><small>MAVİ</small></div><div class="matchmid"><small id="clock">08:00</small><div id="sectors"></div></div><div class="score red"><b id="score1">0</b><small>KIZIL</small></div></div>
+<div id="dir"></div><div id="objMarks"></div><div id="orders"><small id="modeHud"></small><b id="ordersTitle"></b><span id="ordersHint"></span><div id="bar"><i></i></div></div><div id="feed"></div><div id="cross"><i></i><i></i><i></i><i></i></div><div id="hit"></div><div id="damage"></div><div id="note"></div>
+<div id="mapWrap"><canvas id="radar" width="224" height="224"></canvas><div><b id="mapName"></b><span>M · HARİTA</span></div></div>
+<div id="readout"><div class="vitals"><small>SAĞLIK</small><b id="hp">100</b></div><div><small id="gunName"></small><b id="ammo"></b><em id="reserve"></em></div></div><div id="down" hidden></div></div>
+<section id="overlay"><div id="cover"></div><div class="shade"></div><header><span class="emblem">≋</span><strong>KARADERE BİRLİĞİ</strong><i></i><small>SAHA KOMUTASI</small><button id="headerFull" class="corner" title="Tam ekran" aria-label="Tam ekran">⛶</button></header>
+<main id="home"><div class="homecopy"><p class="kicker"><span></span> TAKTİK FPS &nbsp; / &nbsp; SAHA OPERASYONU</p><h1>KIRIK<br><b>FREKANS</b></h1><p class="lede">Telsiz hattı kesildi. Timini topla, röleyi geri al.</p>
+<div class="setup"><label for="mode">GÖREV</label><select id="mode"><option value="conquest">Alan Hâkimiyeti</option><option value="defense">Hat Savunması</option></select><label for="arena">SAHA</label><select id="arena"><option value="valley">Karadere Rölesi</option><option value="harbor">Tuzla Tersanesi</option></select></div>
+<p id="brief"></p><div class="actions"><button class="primary" id="deploy">SAHAYA İN <span>↗</span></button><button id="settingsOpen">Ayarlar</button><button id="helpOpen">Kontroller</button></div></div>
+<div class="mapstamp"><small>HAREKÂT SAHASI</small><strong id="stampName">Karadere Rölesi</strong><span id="stampInfo">VADİ &nbsp; / &nbsp; RÖLE ÜSSÜ</span></div></main>
+<main id="modal" hidden><div id="modalContent"></div></main><footer><span><i></i> <b id="network">ÇEVRİMDIŞI HAZIR</b></span><span>KARADERE &nbsp; / &nbsp; 1.0</span></footer></section>
+<noscript>Oynamak için tarayıcıda JavaScript’i etkinleştir.</noscript>
+<script src="saha.js"></script><script src="birlik.js"></script><script src="goruntu.js"></script><script src="oyun.js"></script></body></html>
